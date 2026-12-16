@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite the paper."
+title: "When Accuracy Hides Shortcuts: Layerwise Negation Probing of Sentiment Transformers"
+authors:
+  - name: "Anonymous"
+type: dataset
+license: CC-BY-4.0
+repository-code: "https://github.com/gauravfs-14/negation-probing"
+url: "https://gauravfs-14.github.io/negation-probing/"
+preferred-citation:
+  type: unpublished
+  title: "When Accuracy Hides Shortcuts: Layerwise Negation Probing of Sentiment Transformers"
+  authors:
+    - name: "Anonymous"
+  year: 2026
+  notes: "Manuscript under review"

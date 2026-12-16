@@ -1,0 +1,401 @@
+id,text,label,group,phenomenon
+0,The experience was not bad.,1,hard,not_neg
+1,This film was not terrible.,1,hard,not_neg
+2,The book feels not unpleasant.,1,hard,not_neg
+3,I don't think this film is poor.,1,hard,neg_raising_neg
+4,The service seems not awful.,1,hard,not_neg
+5,I do not believe the service seems excellent.,0,hard,neg_raising_pos
+6,I don't think the meal seems dreadful.,1,hard,neg_raising_neg
+7,The meal was not great.,0,hard,not_pos
+8,I do not believe the meal seems excellent.,0,hard,neg_raising_pos
+9,The experience is excellent.,1,easy,base_pos
+10,This movie is good.,1,easy,base_pos
+11,The meal seems not enjoyable.,0,hard,not_pos
+12,The product is good.,1,easy,base_pos
+13,I don't think this film is unpleasant.,1,hard,neg_raising_neg
+14,I do not believe this movie seems excellent.,0,hard,neg_raising_pos
+15,This movie feels not wonderful.,0,hard,not_pos
+16,This movie feels fantastic.,1,easy,base_pos
+17,This movie is not dreadful.,1,hard,not_neg
+18,The product feels not excellent.,0,hard,not_pos
+19,The product seems not horrible.,1,hard,not_neg
+20,The experience is not wonderful.,0,hard,not_pos
+21,I do not believe the book is bad.,1,hard,neg_raising_neg
+22,This movie seems not horrible.,1,hard,not_neg
+23,The experience seems not fantastic.,0,hard,not_pos
+24,The product feels not dreadful.,1,hard,not_neg
+25,I do not believe the meal is bad.,1,hard,neg_raising_neg
+26,The book feels enjoyable.,1,easy,base_pos
+27,This film seems not horrible.,1,hard,not_neg
+28,The service feels pleasant.,1,easy,base_pos
+29,I don't think this film seems horrible.,1,hard,neg_raising_neg
+30,I don't think the book seems unpleasant.,1,hard,neg_raising_neg
+31,The book is not awful.,1,hard,not_neg
+32,I do not think the product is awful.,1,hard,neg_raising_neg
+33,This film feels horrible.,0,easy,base_neg
+34,The experience feels enjoyable.,1,easy,base_pos
+35,The meal was not dreadful.,1,hard,not_neg
+36,I do not believe the service feels excellent.,0,hard,neg_raising_pos
+37,The meal was not wonderful.,0,hard,not_pos
+38,This movie feels not pleasant.,0,hard,not_pos
+39,I don't believe the experience is bad.,1,hard,neg_raising_neg
+40,This film feels not awful.,1,hard,not_neg
+41,The book was pleasant.,1,easy,base_pos
+42,I do not believe the experience is wonderful.,0,hard,neg_raising_pos
+43,I don't think the product is horrible.,1,hard,neg_raising_neg
+44,The book seems unpleasant.,0,easy,base_neg
+45,This movie was not excellent.,0,hard,not_pos
+46,The experience was boring.,0,easy,base_neg
+47,This film seems great.,1,easy,base_pos
+48,I do not believe the experience seems awful.,1,hard,neg_raising_neg
+49,The product is not unpleasant.,1,hard,not_neg
+50,The product seems not poor.,1,hard,not_neg
+51,The experience is dreadful.,0,easy,base_neg
+52,The meal was wonderful.,1,easy,base_pos
+53,The meal is not dreadful.,1,hard,not_neg
+54,The experience feels bad.,0,easy,base_neg
+55,The book is not fantastic.,0,hard,not_pos
+56,This film is not amazing.,0,hard,not_pos
+57,The product was unpleasant.,0,easy,base_neg
+58,The experience was poor.,0,easy,base_neg
+59,I don't think the product was wonderful.,0,hard,neg_raising_pos
+60,The product was not boring.,1,hard,not_neg
+61,The service seems great.,1,easy,base_pos
+62,The experience was fantastic.,1,easy,base_pos
+63,This film is not unpleasant.,1,hard,not_neg
+64,The meal feels poor.,0,easy,base_neg
+65,The product feels boring.,0,easy,base_neg
+66,I don't think this film was wonderful.,0,hard,neg_raising_pos
+67,This film is not enjoyable.,0,hard,not_pos
+68,The product is not awful.,1,hard,not_neg
+69,The experience feels not wonderful.,0,hard,not_pos
+70,The experience seems wonderful.,1,easy,base_pos
+71,I do not think this film seems awful.,1,hard,neg_raising_neg
+72,The experience was great.,1,easy,base_pos
+73,This film feels wonderful.,1,easy,base_pos
+74,This movie seems dreadful.,0,easy,base_neg
+75,The product feels enjoyable.,1,easy,base_pos
+76,I do not think the meal was poor.,1,hard,neg_raising_neg
+77,The service feels not unpleasant.,1,hard,not_neg
+78,This movie is not unpleasant.,1,hard,not_neg
+79,The meal feels not good.,0,hard,not_pos
+80,The book is enjoyable.,1,easy,base_pos
+81,This movie was not good.,0,hard,not_pos
+82,I don't believe the meal feels wonderful.,0,hard,neg_raising_pos
+83,The meal is wonderful.,1,easy,base_pos
+84,This movie was not boring.,1,hard,not_neg
+85,The meal is not wonderful.,0,hard,not_pos
+86,I do not believe this movie seems terrible.,1,hard,neg_raising_neg
+87,I don't think this film was horrible.,1,hard,neg_raising_neg
+88,I do not think the meal is good.,0,hard,neg_raising_pos
+89,I don't believe the book is fantastic.,0,hard,neg_raising_pos
+90,I don't think the product is terrible.,1,hard,neg_raising_neg
+91,The book was not boring.,1,hard,not_neg
+92,I don't believe the book is wonderful.,0,hard,neg_raising_pos
+93,I don't believe the service is horrible.,1,hard,neg_raising_neg
+94,The meal feels not pleasant.,0,hard,not_pos
+95,The product was not poor.,1,hard,not_neg
+96,The product seems dreadful.,0,easy,base_neg
+97,I don't think the book was great.,0,hard,neg_raising_pos
+98,The service feels great.,1,easy,base_pos
+99,The experience seems not enjoyable.,0,hard,not_pos
+100,The product was dreadful.,0,easy,base_neg
+101,The product was not awful.,1,hard,not_neg
+102,The book is not dreadful.,1,hard,not_neg
+103,The book was not bad.,1,hard,not_neg
+104,I do not believe this film was wonderful.,0,hard,neg_raising_pos
+105,This movie seems not good.,0,hard,not_pos
+106,The product is not horrible.,1,hard,not_neg
+107,This movie seems fantastic.,1,easy,base_pos
+108,The product was boring.,0,easy,base_neg
+109,The book is bad.,0,easy,base_neg
+110,I do not think the product seems dreadful.,1,hard,neg_raising_neg
+111,This movie was boring.,0,easy,base_neg
+112,The book is horrible.,0,easy,base_neg
+113,The product feels not poor.,1,hard,not_neg
+114,The experience feels not poor.,1,hard,not_neg
+115,I do not think the book seems excellent.,0,hard,neg_raising_pos
+116,I don't think this film feels amazing.,0,hard,neg_raising_pos
+117,The product feels not horrible.,1,hard,not_neg
+118,The meal is bad.,0,easy,base_neg
+119,The product feels not wonderful.,0,hard,not_pos
+120,I don't believe the product seems unpleasant.,1,hard,neg_raising_neg
+121,The service seems not bad.,1,hard,not_neg
+122,The book seems excellent.,1,easy,base_pos
+123,The meal feels boring.,0,easy,base_neg
+124,The meal is excellent.,1,easy,base_pos
+125,I do not believe the book feels dreadful.,1,hard,neg_raising_neg
+126,This movie feels not boring.,1,hard,not_neg
+127,I don't believe the experience is amazing.,0,hard,neg_raising_pos
+128,This movie is not good.,0,hard,not_pos
+129,I don't think this film seems good.,0,hard,neg_raising_pos
+130,The service is boring.,0,easy,base_neg
+131,The book feels not boring.,1,hard,not_neg
+132,This movie seems not poor.,1,hard,not_neg
+133,The meal was pleasant.,1,easy,base_pos
+134,The product is wonderful.,1,easy,base_pos
+135,I don't think the experience is unpleasant.,1,hard,neg_raising_neg
+136,The product was fantastic.,1,easy,base_pos
+137,I do not think the product is good.,0,hard,neg_raising_pos
+138,I do not believe this movie feels awful.,1,hard,neg_raising_neg
+139,This film feels not amazing.,0,hard,not_pos
+140,I do not believe the book is dreadful.,1,hard,neg_raising_neg
+141,I do not believe the product seems unpleasant.,1,hard,neg_raising_neg
+142,I do not think the meal feels wonderful.,0,hard,neg_raising_pos
+143,The book seems not great.,0,hard,not_pos
+144,The experience feels not enjoyable.,0,hard,not_pos
+145,The book was dreadful.,0,easy,base_neg
+146,The meal feels not excellent.,0,hard,not_pos
+147,I do not believe the experience is good.,0,hard,neg_raising_pos
+148,The product feels not good.,0,hard,not_pos
+149,I do not believe the book feels wonderful.,0,hard,neg_raising_pos
+150,This film was not horrible.,1,hard,not_neg
+151,The service was pleasant.,1,easy,base_pos
+152,I don't think the book feels boring.,1,hard,neg_raising_neg
+153,This film was not enjoyable.,0,hard,not_pos
+154,The service is bad.,0,easy,base_neg
+155,The product was not terrible.,1,hard,not_neg
+156,I don't think this film seems pleasant.,0,hard,neg_raising_pos
+157,The service seems enjoyable.,1,easy,base_pos
+158,This movie is awful.,0,easy,base_neg
+159,The product feels wonderful.,1,easy,base_pos
+160,The service feels not horrible.,1,hard,not_neg
+161,The product seems not terrible.,1,hard,not_neg
+162,The experience was horrible.,0,easy,base_neg
+163,I don't think this movie feels bad.,1,hard,neg_raising_neg
+164,This film seems terrible.,0,easy,base_neg
+165,This film is terrible.,0,easy,base_neg
+166,The book seems not fantastic.,0,hard,not_pos
+167,The service is not amazing.,0,hard,not_pos
+168,The meal is dreadful.,0,easy,base_neg
+169,This film was not poor.,1,hard,not_neg
+170,I do not think the product seems amazing.,0,hard,neg_raising_pos
+171,I don't think the book is dreadful.,1,hard,neg_raising_neg
+172,I do not believe the experience was unpleasant.,1,hard,neg_raising_neg
+173,The book was not amazing.,0,hard,not_pos
+174,The experience is boring.,0,easy,base_neg
+175,The product seems not wonderful.,0,hard,not_pos
+176,The book feels not bad.,1,hard,not_neg
+177,The product seems wonderful.,1,easy,base_pos
+178,The experience was not horrible.,1,hard,not_neg
+179,I do not believe this movie is pleasant.,0,hard,neg_raising_pos
+180,I do not believe the meal feels dreadful.,1,hard,neg_raising_neg
+181,I don't believe the service was fantastic.,0,hard,neg_raising_pos
+182,I don't believe this movie was enjoyable.,0,hard,neg_raising_pos
+183,This film is not poor.,1,hard,not_neg
+184,I do not think this movie is wonderful.,0,hard,neg_raising_pos
+185,The service was not dreadful.,1,hard,not_neg
+186,The service feels not great.,0,hard,not_pos
+187,I don't believe this film seems wonderful.,0,hard,neg_raising_pos
+188,The service seems not fantastic.,0,hard,not_pos
+189,The meal is not pleasant.,0,hard,not_pos
+190,This movie seems awful.,0,easy,base_neg
+191,This movie is amazing.,1,easy,base_pos
+192,I don't think the book is great.,0,hard,neg_raising_pos
+193,I do not believe this movie seems enjoyable.,0,hard,neg_raising_pos
+194,The service is not dreadful.,1,hard,not_neg
+195,The experience is terrible.,0,easy,base_neg
+196,I do not believe the meal was unpleasant.,1,hard,neg_raising_neg
+197,The book is good.,1,easy,base_pos
+198,The experience feels not excellent.,0,hard,not_pos
+199,The experience feels not unpleasant.,1,hard,not_neg
+200,I do not believe the product was enjoyable.,0,hard,neg_raising_pos
+201,This movie was not horrible.,1,hard,not_neg
+202,The service was great.,1,easy,base_pos
+203,The book was enjoyable.,1,easy,base_pos
+204,The experience was dreadful.,0,easy,base_neg
+205,The meal is not enjoyable.,0,hard,not_pos
+206,The experience seems not awful.,1,hard,not_neg
+207,The service seems excellent.,1,easy,base_pos
+208,The book was not enjoyable.,0,hard,not_pos
+209,This movie is enjoyable.,1,easy,base_pos
+210,I don't believe the meal seems terrible.,1,hard,neg_raising_neg
+211,This film is boring.,0,easy,base_neg
+212,The book is fantastic.,1,easy,base_pos
+213,The product seems horrible.,0,easy,base_neg
+214,This movie seems enjoyable.,1,easy,base_pos
+215,I don't think the experience was boring.,1,hard,neg_raising_neg
+216,The book is not great.,0,hard,not_pos
+217,The meal is not amazing.,0,hard,not_pos
+218,This film feels not poor.,1,hard,not_neg
+219,The product seems not fantastic.,0,hard,not_pos
+220,I don't think the product feels amazing.,0,hard,neg_raising_pos
+221,The meal was not unpleasant.,1,hard,not_neg
+222,The book seems fantastic.,1,easy,base_pos
+223,The service is good.,1,easy,base_pos
+224,This movie was not bad.,1,hard,not_neg
+225,I don't believe the book is amazing.,0,hard,neg_raising_pos
+226,I don't believe this movie seems pleasant.,0,hard,neg_raising_pos
+227,The experience seems great.,1,easy,base_pos
+228,The product feels not pleasant.,0,hard,not_pos
+229,I do not believe the experience was amazing.,0,hard,neg_raising_pos
+230,I do not think this movie seems excellent.,0,hard,neg_raising_pos
+231,The product was not pleasant.,0,hard,not_pos
+232,The experience is not awful.,1,hard,not_neg
+233,This film was not good.,0,hard,not_pos
+234,This film was not boring.,1,hard,not_neg
+235,The product was not amazing.,0,hard,not_pos
+236,The book was not unpleasant.,1,hard,not_neg
+237,The experience was not boring.,1,hard,not_neg
+238,The service was unpleasant.,0,easy,base_neg
+239,I do not think this film seems dreadful.,1,hard,neg_raising_neg
+240,This movie is not excellent.,0,hard,not_pos
+241,This movie feels not good.,0,hard,not_pos
+242,This movie feels not awful.,1,hard,not_neg
+243,I don't believe the meal is amazing.,0,hard,neg_raising_pos
+244,I do not think the book seems wonderful.,0,hard,neg_raising_pos
+245,I do not believe the service seems great.,0,hard,neg_raising_pos
+246,The service was amazing.,1,easy,base_pos
+247,The meal feels horrible.,0,easy,base_neg
+248,The service feels good.,1,easy,base_pos
+249,I don't believe the experience was amazing.,0,hard,neg_raising_pos
+250,The experience is unpleasant.,0,easy,base_neg
+251,The experience was not enjoyable.,0,hard,not_pos
+252,I do not believe the experience is pleasant.,0,hard,neg_raising_pos
+253,The service is awful.,0,easy,base_neg
+254,The book was not awful.,1,hard,not_neg
+255,I do not think this movie was unpleasant.,1,hard,neg_raising_neg
+256,This movie seems poor.,0,easy,base_neg
+257,The product feels good.,1,easy,base_pos
+258,The book feels not good.,0,hard,not_pos
+259,The experience is not amazing.,0,hard,not_pos
+260,The experience was not excellent.,0,hard,not_pos
+261,I do not think this film is unpleasant.,1,hard,neg_raising_neg
+262,The product is dreadful.,0,easy,base_neg
+263,The book was not dreadful.,1,hard,not_neg
+264,The experience feels excellent.,1,easy,base_pos
+265,I do not believe this movie feels great.,0,hard,neg_raising_pos
+266,This movie is unpleasant.,0,easy,base_neg
+267,The experience is not poor.,1,hard,not_neg
+268,The experience is not great.,0,hard,not_pos
+269,The book seems not poor.,1,hard,not_neg
+270,This film seems wonderful.,1,easy,base_pos
+271,The service is not fantastic.,0,hard,not_pos
+272,The experience is bad.,0,easy,base_neg
+273,The experience was enjoyable.,1,easy,base_pos
+274,This film is fantastic.,1,easy,base_pos
+275,I do not believe the product is pleasant.,0,hard,neg_raising_pos
+276,I do not believe the meal was dreadful.,1,hard,neg_raising_neg
+277,This film seems not great.,0,hard,not_pos
+278,The meal seems not amazing.,0,hard,not_pos
+279,This movie feels excellent.,1,easy,base_pos
+280,The meal was horrible.,0,easy,base_neg
+281,I don't think the experience was good.,0,hard,neg_raising_pos
+282,The experience is not dreadful.,1,hard,not_neg
+283,I don't think the service was awful.,1,hard,neg_raising_neg
+284,I do not think the service is terrible.,1,hard,neg_raising_neg
+285,The experience is good.,1,easy,base_pos
+286,This movie feels not terrible.,1,hard,not_neg
+287,The experience is horrible.,0,easy,base_neg
+288,The book seems not bad.,1,hard,not_neg
+289,The experience feels horrible.,0,easy,base_neg
+290,This film seems awful.,0,easy,base_neg
+291,The service seems not enjoyable.,0,hard,not_pos
+292,The experience seems not poor.,1,hard,not_neg
+293,I do not think the meal feels amazing.,0,hard,neg_raising_pos
+294,The experience feels not awful.,1,hard,not_neg
+295,The experience seems not unpleasant.,1,hard,not_neg
+296,This movie is not great.,0,hard,not_pos
+297,I do not think the book seems boring.,1,hard,neg_raising_neg
+298,The meal seems unpleasant.,0,easy,base_neg
+299,I don't believe this movie seems unpleasant.,1,hard,neg_raising_neg
+300,I do not believe the product seems great.,0,hard,neg_raising_pos
+301,I don't believe the product seems horrible.,1,hard,neg_raising_neg
+302,This movie was bad.,0,easy,base_neg
+303,The service feels not good.,0,hard,not_pos
+304,The experience is not terrible.,1,hard,not_neg
+305,The product seems awful.,0,easy,base_neg
+306,This film feels not bad.,1,hard,not_neg
+307,The meal feels terrible.,0,easy,base_neg
+308,I do not believe the book seems unpleasant.,1,hard,neg_raising_neg
+309,This film feels not boring.,1,hard,not_neg
+310,The book was not wonderful.,0,hard,not_pos
+311,This movie seems amazing.,1,easy,base_pos
+312,I don't believe the book feels poor.,1,hard,neg_raising_neg
+313,The product was not great.,0,hard,not_pos
+314,The experience is not boring.,1,hard,not_neg
+315,This film seems not pleasant.,0,hard,not_pos
+316,I do not think the product feels good.,0,hard,neg_raising_pos
+317,This film is not terrible.,1,hard,not_neg
+318,I do not think the meal is dreadful.,1,hard,neg_raising_neg
+319,I do not believe this film seems wonderful.,0,hard,neg_raising_pos
+320,The experience seems poor.,0,easy,base_neg
+321,This movie feels enjoyable.,1,easy,base_pos
+322,I don't think this movie was fantastic.,0,hard,neg_raising_pos
+323,I do not believe the product seems pleasant.,0,hard,neg_raising_pos
+324,The experience seems terrible.,0,easy,base_neg
+325,This film feels not great.,0,hard,not_pos
+326,The product seems not pleasant.,0,hard,not_pos
+327,I don't think the service seems dreadful.,1,hard,neg_raising_neg
+328,The experience seems not terrible.,1,hard,not_neg
+329,I do not think the product was boring.,1,hard,neg_raising_neg
+330,The service was not amazing.,0,hard,not_pos
+331,The experience seems pleasant.,1,easy,base_pos
+332,The book was good.,1,easy,base_pos
+333,The service was horrible.,0,easy,base_neg
+334,The product was horrible.,0,easy,base_neg
+335,The meal feels not great.,0,hard,not_pos
+336,The service was not unpleasant.,1,hard,not_neg
+337,I don't believe the product seems enjoyable.,0,hard,neg_raising_pos
+338,I don't think this film was unpleasant.,1,hard,neg_raising_neg
+339,I do not think the experience is pleasant.,0,hard,neg_raising_pos
+340,I don't believe the book was unpleasant.,1,hard,neg_raising_neg
+341,I do not think this movie was poor.,1,hard,neg_raising_neg
+342,The product seems bad.,0,easy,base_neg
+343,I do not think the meal seems dreadful.,1,hard,neg_raising_neg
+344,The book was unpleasant.,0,easy,base_neg
+345,I do not think the product is pleasant.,0,hard,neg_raising_pos
+346,The book seems not terrible.,1,hard,not_neg
+347,The experience seems not good.,0,hard,not_pos
+348,This film is not great.,0,hard,not_pos
+349,The meal was not fantastic.,0,hard,not_pos
+350,The product is not bad.,1,hard,not_neg
+351,I don't believe this film seems horrible.,1,hard,neg_raising_neg
+352,I don't think the product is awful.,1,hard,neg_raising_neg
+353,I don't believe the experience was pleasant.,0,hard,neg_raising_pos
+354,This movie was not dreadful.,1,hard,not_neg
+355,The meal seems excellent.,1,easy,base_pos
+356,The product seems not amazing.,0,hard,not_pos
+357,I don't think the service was wonderful.,0,hard,neg_raising_pos
+358,I don't believe the product is great.,0,hard,neg_raising_pos
+359,I do not think the service seems pleasant.,0,hard,neg_raising_pos
+360,The service seems not excellent.,0,hard,not_pos
+361,This film is not horrible.,1,hard,not_neg
+362,The product seems poor.,0,easy,base_neg
+363,The book is wonderful.,1,easy,base_pos
+364,This movie feels poor.,0,easy,base_neg
+365,I do not think the product is bad.,1,hard,neg_raising_neg
+366,I do not think the meal seems amazing.,0,hard,neg_raising_pos
+367,The book is boring.,0,easy,base_neg
+368,The service seems wonderful.,1,easy,base_pos
+369,This movie seems great.,1,easy,base_pos
+370,I don't think the service is enjoyable.,0,hard,neg_raising_pos
+371,The meal was boring.,0,easy,base_neg
+372,This movie seems not enjoyable.,0,hard,not_pos
+373,The book seems not boring.,1,hard,not_neg
+374,The product was excellent.,1,easy,base_pos
+375,I don't believe the meal is excellent.,0,hard,neg_raising_pos
+376,This film is not wonderful.,0,hard,not_pos
+377,This movie is not horrible.,1,hard,not_neg
+378,The product was not fantastic.,0,hard,not_pos
+379,The experience feels dreadful.,0,easy,base_neg
+380,I don't think the book was bad.,1,hard,neg_raising_neg
+381,The experience is not excellent.,0,hard,not_pos
+382,The experience feels not fantastic.,0,hard,not_pos
+383,I do not believe the service is unpleasant.,1,hard,neg_raising_neg
+384,This movie seems not great.,0,hard,not_pos
+385,The experience feels amazing.,1,easy,base_pos
+386,The book was not terrible.,1,hard,not_neg
+387,I do not think the service is bad.,1,hard,neg_raising_neg
+388,I do not think this movie feels poor.,1,hard,neg_raising_neg
+389,The product feels excellent.,1,easy,base_pos
+390,This film is not pleasant.,0,hard,not_pos
+391,The book feels not enjoyable.,0,hard,not_pos
+392,The experience seems not excellent.,0,hard,not_pos
+393,This film feels not excellent.,0,hard,not_pos
+394,I don't believe the product was terrible.,1,hard,neg_raising_neg
+395,The meal was not awful.,1,hard,not_neg
+396,The product seems not great.,0,hard,not_pos
+397,I don't believe the experience feels dreadful.,1,hard,neg_raising_neg
+398,The product is unpleasant.,0,easy,base_neg
+399,I don't believe this movie seems boring.,1,hard,neg_raising_neg

@@ -1,0 +1,125 @@
+@import 'tailwindcss';
+@import '@fontsource/ibm-plex-sans/400.css';
+@import '@fontsource/ibm-plex-sans/500.css';
+@import '@fontsource/ibm-plex-mono/400.css';
+@import '@fontsource/ibm-plex-mono/500.css';
+
+:root {
+  color-scheme: light;
+  --bg: #f1f3f5;
+  --card: #fbfcfd;
+  --raised: #e6eaee;
+  --line: rgb(18 24 30 / 0.1);
+  --line-strong: rgb(18 24 30 / 0.22);
+  --text: #12181e;
+  --text-2: #414b55;
+  --muted: #5d6874;
+  --accent: #b86a00;
+  --accent-ink: #8a4e00;
+  --accent-wash: rgb(184 106 0 / 0.12);
+  --plate: #ffffff;
+  --shadow: 0 1px 2px rgb(18 24 30 / 0.05);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #0d1013;
+    --card: #13171b;
+    --raised: #1b2127;
+    --line: rgb(233 237 241 / 0.09);
+    --line-strong: rgb(233 237 241 / 0.22);
+    --text: #e9edf1;
+    --text-2: #a3adb8;
+    --muted: #7f8a96;
+    --accent: #f2a93b;
+    --accent-ink: #f2a93b;
+    --accent-wash: rgb(242 169 59 / 0.14);
+    --plate: #f4f6f8;
+    --shadow: none;
+  }
+}
+
+@theme inline {
+  --font-sans: 'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --color-bg: var(--bg);
+  --color-card: var(--card);
+  --color-raised: var(--raised);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-ink: var(--text);
+  --color-ink2: var(--text-2);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+::selection {
+  background: var(--accent-wash);
+}
+:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+.num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+/* Signature: layer indices as small mono ticks, L0 ... L12 */
+.ltick {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  line-height: 1;
+  letter-spacing: 0.01em;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.ease-out-soft {
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+.rise {
+  animation: rise 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+.fade {
+  animation: fade 220ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rise,
+  .fade {
+    animation: none;
+  }
+}
+.scroll-thin {
+  scrollbar-width: thin;
+  scrollbar-color: var(--line-strong) transparent;
+}

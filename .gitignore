@@ -1,0 +1,6 @@
+node_modules/
+site/dist/
+.DS_Store
+__pycache__/
+*.pyc
+scripts/sync.local.env

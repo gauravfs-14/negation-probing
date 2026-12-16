@@ -1,0 +1,2402 @@
+[
+ {
+  "text": "The experience was not bad.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "This film was not terrible.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The book feels not unpleasant.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "I don't think this film is poor.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "The service seems not awful.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "I do not believe the service seems excellent.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "I don't think the meal seems dreadful.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "The meal was not great.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "I do not believe the meal seems excellent.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "The experience is excellent.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "This movie is good.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "The meal seems not enjoyable.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "The product is good.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "I don't think this film is unpleasant.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "I do not believe this movie seems excellent.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "This movie feels not wonderful.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "This movie feels fantastic.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "This movie is not dreadful.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The product feels not excellent.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "The product seems not horrible.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The experience is not wonderful.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "I do not believe the book is bad.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "This movie seems not horrible.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The experience seems not fantastic.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "The product feels not dreadful.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "I do not believe the meal is bad.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "The book feels enjoyable.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "This film seems not horrible.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The service feels pleasant.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "I don't think this film seems horrible.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "I don't think the book seems unpleasant.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "The book is not awful.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "I do not think the product is awful.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "This film feels horrible.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "The experience feels enjoyable.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "The meal was not dreadful.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "I do not believe the service feels excellent.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "The meal was not wonderful.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "This movie feels not pleasant.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "I don't believe the experience is bad.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "This film feels not awful.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The book was pleasant.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "I do not believe the experience is wonderful.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "I don't think the product is horrible.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "The book seems unpleasant.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "This movie was not excellent.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "The experience was boring.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "This film seems great.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "I do not believe the experience seems awful.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "The product is not unpleasant.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The product seems not poor.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The experience is dreadful.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "The meal was wonderful.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "The meal is not dreadful.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The experience feels bad.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "The book is not fantastic.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "This film is not amazing.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "The product was unpleasant.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "The experience was poor.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "I don't think the product was wonderful.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "The product was not boring.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The service seems great.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "The experience was fantastic.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "This film is not unpleasant.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The meal feels poor.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "The product feels boring.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "I don't think this film was wonderful.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "This film is not enjoyable.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "The product is not awful.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The experience feels not wonderful.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "The experience seems wonderful.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "I do not think this film seems awful.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "The experience was great.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "This film feels wonderful.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "This movie seems dreadful.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "The product feels enjoyable.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "I do not think the meal was poor.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "The service feels not unpleasant.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "This movie is not unpleasant.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The meal feels not good.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "The book is enjoyable.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "This movie was not good.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "I don't believe the meal feels wonderful.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "The meal is wonderful.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "This movie was not boring.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The meal is not wonderful.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "I do not believe this movie seems terrible.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "I don't think this film was horrible.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "I do not think the meal is good.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "I don't believe the book is fantastic.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "I don't think the product is terrible.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "The book was not boring.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "I don't believe the book is wonderful.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "I don't believe the service is horrible.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "The meal feels not pleasant.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "The product was not poor.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The product seems dreadful.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "I don't think the book was great.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "The service feels great.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "The experience seems not enjoyable.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "The product was dreadful.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "The product was not awful.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The book is not dreadful.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The book was not bad.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "I do not believe this film was wonderful.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "This movie seems not good.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "The product is not horrible.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "This movie seems fantastic.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "The product was boring.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "The book is bad.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "I do not think the product seems dreadful.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "This movie was boring.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "The book is horrible.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "The product feels not poor.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The experience feels not poor.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "I do not think the book seems excellent.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "I don't think this film feels amazing.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "The product feels not horrible.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The meal is bad.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "The product feels not wonderful.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "I don't believe the product seems unpleasant.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "The service seems not bad.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The book seems excellent.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "The meal feels boring.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "The meal is excellent.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "I do not believe the book feels dreadful.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "This movie feels not boring.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "I don't believe the experience is amazing.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "This movie is not good.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "I don't think this film seems good.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "The service is boring.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "The book feels not boring.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "This movie seems not poor.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The meal was pleasant.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "The product is wonderful.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "I don't think the experience is unpleasant.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "The product was fantastic.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "I do not think the product is good.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "I do not believe this movie feels awful.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "This film feels not amazing.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "I do not believe the book is dreadful.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "I do not believe the product seems unpleasant.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "I do not think the meal feels wonderful.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "The book seems not great.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "The experience feels not enjoyable.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "The book was dreadful.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "The meal feels not excellent.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "I do not believe the experience is good.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "The product feels not good.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "I do not believe the book feels wonderful.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "This film was not horrible.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The service was pleasant.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "I don't think the book feels boring.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "This film was not enjoyable.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "The service is bad.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "The product was not terrible.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "I don't think this film seems pleasant.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "The service seems enjoyable.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "This movie is awful.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "The product feels wonderful.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "The service feels not horrible.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The product seems not terrible.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The experience was horrible.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "I don't think this movie feels bad.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "This film seems terrible.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "This film is terrible.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "The book seems not fantastic.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "The service is not amazing.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "The meal is dreadful.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "This film was not poor.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "I do not think the product seems amazing.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "I don't think the book is dreadful.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "I do not believe the experience was unpleasant.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "The book was not amazing.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "The experience is boring.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "The product seems not wonderful.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "The book feels not bad.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The product seems wonderful.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "The experience was not horrible.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "I do not believe this movie is pleasant.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "I do not believe the meal feels dreadful.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "I don't believe the service was fantastic.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "I don't believe this movie was enjoyable.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "This film is not poor.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "I do not think this movie is wonderful.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "The service was not dreadful.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The service feels not great.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "I don't believe this film seems wonderful.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "The service seems not fantastic.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "The meal is not pleasant.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "This movie seems awful.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "This movie is amazing.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "I don't think the book is great.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "I do not believe this movie seems enjoyable.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "The service is not dreadful.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The experience is terrible.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "I do not believe the meal was unpleasant.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "The book is good.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "The experience feels not excellent.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "The experience feels not unpleasant.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "I do not believe the product was enjoyable.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "This movie was not horrible.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The service was great.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "The book was enjoyable.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "The experience was dreadful.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "The meal is not enjoyable.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "The experience seems not awful.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The service seems excellent.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "The book was not enjoyable.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "This movie is enjoyable.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "I don't believe the meal seems terrible.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "This film is boring.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "The book is fantastic.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "The product seems horrible.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "This movie seems enjoyable.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "I don't think the experience was boring.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "The book is not great.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "The meal is not amazing.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "This film feels not poor.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The product seems not fantastic.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "I don't think the product feels amazing.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "The meal was not unpleasant.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The book seems fantastic.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "The service is good.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "This movie was not bad.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "I don't believe the book is amazing.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "I don't believe this movie seems pleasant.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "The experience seems great.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "The product feels not pleasant.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "I do not believe the experience was amazing.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "I do not think this movie seems excellent.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "The product was not pleasant.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "The experience is not awful.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "This film was not good.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "This film was not boring.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The product was not amazing.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "The book was not unpleasant.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The experience was not boring.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The service was unpleasant.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "I do not think this film seems dreadful.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "This movie is not excellent.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "This movie feels not good.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "This movie feels not awful.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "I don't believe the meal is amazing.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "I do not think the book seems wonderful.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "I do not believe the service seems great.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "The service was amazing.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "The meal feels horrible.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "The service feels good.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "I don't believe the experience was amazing.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "The experience is unpleasant.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "The experience was not enjoyable.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "I do not believe the experience is pleasant.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "The service is awful.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "The book was not awful.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "I do not think this movie was unpleasant.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "This movie seems poor.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "The product feels good.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "The book feels not good.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "The experience is not amazing.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "The experience was not excellent.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "I do not think this film is unpleasant.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "The product is dreadful.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "The book was not dreadful.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The experience feels excellent.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "I do not believe this movie feels great.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "This movie is unpleasant.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "The experience is not poor.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The experience is not great.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "The book seems not poor.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "This film seems wonderful.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "The service is not fantastic.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "The experience is bad.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "The experience was enjoyable.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "This film is fantastic.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "I do not believe the product is pleasant.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "I do not believe the meal was dreadful.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "This film seems not great.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "The meal seems not amazing.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "This movie feels excellent.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "The meal was horrible.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "I don't think the experience was good.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "The experience is not dreadful.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "I don't think the service was awful.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "I do not think the service is terrible.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "The experience is good.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "This movie feels not terrible.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The experience is horrible.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "The book seems not bad.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The experience feels horrible.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "This film seems awful.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "The service seems not enjoyable.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "The experience seems not poor.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "I do not think the meal feels amazing.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "The experience feels not awful.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The experience seems not unpleasant.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "This movie is not great.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "I do not think the book seems boring.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "The meal seems unpleasant.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "I don't believe this movie seems unpleasant.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "I do not believe the product seems great.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "I don't believe the product seems horrible.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "This movie was bad.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "The service feels not good.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "The experience is not terrible.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The product seems awful.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "This film feels not bad.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The meal feels terrible.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "I do not believe the book seems unpleasant.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "This film feels not boring.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The book was not wonderful.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "This movie seems amazing.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "I don't believe the book feels poor.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "The product was not great.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "The experience is not boring.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "This film seems not pleasant.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "I do not think the product feels good.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "This film is not terrible.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "I do not think the meal is dreadful.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "I do not believe this film seems wonderful.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "The experience seems poor.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "This movie feels enjoyable.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "I don't think this movie was fantastic.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "I do not believe the product seems pleasant.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "The experience seems terrible.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "This film feels not great.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "The product seems not pleasant.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "I don't think the service seems dreadful.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "The experience seems not terrible.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "I do not think the product was boring.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "The service was not amazing.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "The experience seems pleasant.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "The book was good.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "The service was horrible.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "The product was horrible.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "The meal feels not great.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "The service was not unpleasant.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "I don't believe the product seems enjoyable.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "I don't think this film was unpleasant.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "I do not think the experience is pleasant.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "I don't believe the book was unpleasant.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "I do not think this movie was poor.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "The product seems bad.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "I do not think the meal seems dreadful.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "The book was unpleasant.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "I do not think the product is pleasant.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "The book seems not terrible.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The experience seems not good.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "This film is not great.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "The meal was not fantastic.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "The product is not bad.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "I don't believe this film seems horrible.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "I don't think the product is awful.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "I don't believe the experience was pleasant.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "This movie was not dreadful.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The meal seems excellent.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "The product seems not amazing.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "I don't think the service was wonderful.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "I don't believe the product is great.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "I do not think the service seems pleasant.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "The service seems not excellent.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "This film is not horrible.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The product seems poor.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "The book is wonderful.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "This movie feels poor.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "I do not think the product is bad.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "I do not think the meal seems amazing.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "The book is boring.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "The service seems wonderful.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "This movie seems great.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "I don't think the service is enjoyable.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "The meal was boring.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "This movie seems not enjoyable.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "The book seems not boring.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The product was excellent.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "I don't believe the meal is excellent.",
+  "label": 0,
+  "group": "hard",
+  "phen": "neg_raising_pos"
+ },
+ {
+  "text": "This film is not wonderful.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "This movie is not horrible.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The product was not fantastic.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "The experience feels dreadful.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "I don't think the book was bad.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "The experience is not excellent.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "The experience feels not fantastic.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "I do not believe the service is unpleasant.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "This movie seems not great.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "The experience feels amazing.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "The book was not terrible.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "I do not think the service is bad.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "I do not think this movie feels poor.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "The product feels excellent.",
+  "label": 1,
+  "group": "easy",
+  "phen": "base_pos"
+ },
+ {
+  "text": "This film is not pleasant.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "The book feels not enjoyable.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "The experience seems not excellent.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "This film feels not excellent.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "I don't believe the product was terrible.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "The meal was not awful.",
+  "label": 1,
+  "group": "hard",
+  "phen": "not_neg"
+ },
+ {
+  "text": "The product seems not great.",
+  "label": 0,
+  "group": "hard",
+  "phen": "not_pos"
+ },
+ {
+  "text": "I don't believe the experience feels dreadful.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ },
+ {
+  "text": "The product is unpleasant.",
+  "label": 0,
+  "group": "easy",
+  "phen": "base_neg"
+ },
+ {
+  "text": "I don't believe this movie seems boring.",
+  "label": 1,
+  "group": "hard",
+  "phen": "neg_raising_neg"
+ }
+]

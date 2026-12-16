@@ -1,0 +1,7 @@
+group,phenomenon,label,count
+easy,base_neg,0,60
+easy,base_pos,1,60
+hard,neg_raising_neg,1,60
+hard,neg_raising_pos,0,60
+hard,not_neg,1,80
+hard,not_pos,0,80
